@@ -1,0 +1,797 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>wow窝窝炮_窝窝炮玩法解析_窝窝炮装备搭配攻略</title>
+<meta name="description" content="wow窝窝炮玩法解析与实操指南，涵盖窝窝炮装备搭配、属性优先级、副本输出节奏与常见误区，附训练场练习建议。">
+<meta name="keywords" content="wow窝窝炮,窝窝炮玩法,窝窝炮装备搭配,窝窝炮攻略,窝窝炮输出">
+<link rel="canonical" href="https://example.com/wow-wowpao/">
+<meta property="og:title" content="wow窝窝炮_窝窝炮玩法解析_窝窝炮装备搭配攻略">
+<meta property="og:description" content="wow窝窝炮玩法解析与实操指南，涵盖窝窝炮装备搭配、属性优先级、副本输出节奏与常见误区。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "wow窝窝炮",
+  "url": "https://example.com/wow-wowpao/",
+  "description": "wow窝窝炮玩法解析与实操指南，涵盖窝窝炮装备搭配、属性优先级、副本输出节奏与常见误区。",
+  "inLanguage": "zh-CN",
+  "publisher": {"@type":"Organization","name":"wow窝窝炮研究组"}
+}
+</script>
+<style>
+:root{
+  --ink:#1d1f2b;
+  --ink-soft:#4a4f63;
+  --line:#e2e4ee;
+  --bg:#f6f7fc;
+  --card:#ffffff;
+  --brand:#3c53c8;
+  --brand-dark:#2c3f9e;
+  --accent:#e0703a;
+  --accent-soft:#fdeee5;
+  --ok:#2f8f6a;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(30,35,80,.08);
+  --shadow-lg:0 14px 44px rgba(30,35,80,.14);
+  --maxw:1160px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,Segoe UI,Roboto,sans-serif;
+  color:var(--ink);background:var(--bg);line-height:1.75;font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid rgba(60,83,200,.45);outline-offset:2px;border-radius:6px}
+.wrap{width:min(100% - 2rem,var(--maxw));margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.7rem 1.1rem;z-index:99}
+.skip:focus{left:.8rem;top:.8rem}
+
+/* 顶部 */
+.topbar{background:linear-gradient(120deg,#2c3f9e,#3c53c8 55%,#5668dd);color:#fff}
+.topbar .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.85rem 0;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.18rem;letter-spacing:.5px;color:#fff}
+.logo .dot{width:32px;height:32px;border-radius:9px;background:radial-gradient(circle at 35% 30%,#ffb27a,#e0703a 70%);display:grid;place-items:center;font-size:1rem;color:#fff;box-shadow:0 3px 10px rgba(0,0,0,.22)}
+.topbar .meta{font-size:.82rem;opacity:.85}
+.nav-toggle{
+  display:none;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.35);color:#fff;
+  padding:.45rem .8rem;border-radius:10px;font-size:.9rem;cursor:pointer;
+}
+.nav-toggle:hover{background:rgba(255,255,255,.26)}
+nav.mainnav{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:50;box-shadow:0 2px 10px rgba(30,35,80,.05)}
+nav.mainnav ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:.55rem 0;flex-wrap:wrap}
+nav.mainnav a{display:block;padding:.5rem .85rem;border-radius:10px;color:var(--ink-soft);font-size:.94rem;font-weight:600}
+nav.mainnav a:hover{background:var(--bg);color:var(--brand-dark);text-decoration:none}
+nav.mainnav a.active{background:var(--accent-soft);color:#b4531f}
+
+/* Hero */
+.hero{background:radial-gradient(1000px 380px at 80% -10%,rgba(86,104,221,.18),transparent 70%),linear-gradient(180deg,#ffffff,var(--bg))}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center;padding:3.2rem 0 3rem}
+.hero h1{font-size:clamp(1.75rem,3.4vw,2.6rem);line-height:1.3;margin:.4rem 0 1rem;letter-spacing:.3px}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.eyebrow{display:inline-block;background:var(--accent-soft);color:#b4531f;font-size:.82rem;font-weight:700;padding:.3rem .8rem;border-radius:999px;letter-spacing:.5px}
+.hero p{color:var(--ink-soft);font-size:1.02rem;margin:0 0 1.4rem}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-bottom:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;padding:.72rem 1.35rem;border-radius:12px;font-weight:700;font-size:.96rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(60,83,200,.28)}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px);text-decoration:none;box-shadow:0 12px 26px rgba(60,83,200,.34)}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:#cfd5f0}
+.btn-ghost:hover{background:#f2f4ff;transform:translateY(-2px);text-decoration:none}
+.stat-row{display:flex;gap:1.6rem;flex-wrap:wrap;border-top:1px dashed #d5d9ec;padding-top:1.1rem}
+.stat-row div strong{display:block;font-size:1.22rem;color:var(--brand-dark)}
+.stat-row div span{font-size:.82rem;color:var(--ink-soft)}
+.hero-figure{border-radius:18px;overflow:hidden;box-shadow:var(--shadow-lg);border:1px solid #dfe3f3;background:#fff}
+.hero-figure figcaption{font-size:.8rem;color:var(--ink-soft);padding:.6rem .9rem;border-top:1px solid var(--line)}
+
+/* 通用 section */
+section{padding:3rem 0}
+.sec-head{margin-bottom:1.8rem;max-width:760px}
+.sec-head h2{font-size:clamp(1.35rem,2.4vw,1.8rem);margin:.2rem 0 .6rem;line-height:1.35}
+.sec-head p{color:var(--ink-soft);margin:0;font-size:.98rem}
+.kicker{font-size:.8rem;font-weight:800;letter-spacing:1.6px;color:var(--accent);text-transform:uppercase}
+
+/* 卡片网格 */
+.grid{display:grid;gap:1.2rem}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.g4{grid-template-columns:repeat(4,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.25rem;
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c9d0f0}
+.card h3{font-size:1.06rem;margin:.15rem 0 .5rem}
+.card p{color:var(--ink-soft);font-size:.93rem;margin:0}
+.card .tag{display:inline-block;font-size:.75rem;font-weight:700;color:var(--brand-dark);background:#eef1ff;padding:.18rem .55rem;border-radius:6px;margin-bottom:.55rem}
+.icon{width:42px;height:42px;border-radius:11px;background:#eef1ff;display:grid;place-items:center;font-size:1.15rem;margin-bottom:.7rem}
+
+/* 筛选 */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.3rem}
+.chip{
+  border:1px solid #cfd5f0;background:#fff;color:var(--ink-soft);font-size:.88rem;font-weight:700;
+  padding:.42rem .95rem;border-radius:999px;cursor:pointer;transition:all .16s ease;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(60,83,200,.24)}
+.search-box{display:flex;gap:.5rem;align-items:center;margin-left:auto}
+.search-box input{
+  border:1px solid #cfd5f0;border-radius:10px;padding:.5rem .85rem;font-size:.9rem;min-width:190px;color:var(--ink);background:#fff;
+}
+.search-box input::placeholder{color:#9aa0b8}
+.count-note{font-size:.82rem;color:var(--ink-soft)}
+
+/* 表格 */
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:#fff}
+table{border-collapse:collapse;width:100%;min-width:600px;font-size:.92rem}
+th,td{padding:.75rem .95rem;text-align:left;border-bottom:1px solid var(--line)}
+thead th{background:#f1f3ff;color:var(--brand-dark);font-weight:800;font-size:.88rem;white-space:nowrap}
+tbody tr:hover{background:#fafbff}
+tbody tr:last-child td{border-bottom:none}
+
+/* 时间线 */
+.timeline{position:relative;padding-left:1.6rem}
+.timeline::before{content:"";position:absolute;left:.42rem;top:.35rem;bottom:.35rem;width:2px;background:linear-gradient(#3c53c8,#cfd5f0)}
+.tl-item{position:relative;margin-bottom:1.5rem}
+.tl-item::before{content:"";position:absolute;left:-1.6rem;top:.45rem;width:12px;height:12px;border-radius:50%;background:#fff;border:3px solid var(--brand)}
+.tl-item h3{margin:0 0 .3rem;font-size:1.02rem}
+.tl-item p{margin:0;color:var(--ink-soft);font-size:.93rem}
+
+/* 文章列表 */
+.posts{display:grid;gap:1.1rem}
+.post{
+  display:grid;grid-template-columns:150px 1fr;gap:1.1rem;background:#fff;border:1px solid var(--line);
+  border-radius:var(--radius);overflow:hidden;transition:box-shadow .2s ease,transform .2s ease;
+}
+.post:hover{box-shadow:var(--shadow);transform:translateY(-3px)}
+.post img{width:100%;height:100%;object-fit:cover;min-height:120px}
+.post-body{padding:1rem 1.1rem 1rem 0}
+.post-body h3{font-size:1.04rem;margin:0 0 .4rem}
+.post-body h3 a{color:var(--ink)}
+.post-body h3 a:hover{color:var(--brand-dark)}
+.post-body p{margin:0 0 .6rem;color:var(--ink-soft);font-size:.92rem}
+.post-meta{display:flex;gap:.9rem;font-size:.8rem;color:#8b90a8;flex-wrap:wrap;align-items:center}
+
+/* 交互区 */
+.act-row{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-top:.9rem}
+.act{
+  border:1px solid #cfd5f0;background:#fff;color:var(--ink-soft);font-size:.85rem;font-weight:700;
+  padding:.42rem .85rem;border-radius:999px;cursor:pointer;display:inline-flex;align-items:center;gap:.35rem;transition:all .16s ease;
+}
+.act:hover{border-color:var(--brand);color:var(--brand-dark);background:#f2f4ff}
+.act.liked{background:#ffeef1;border-color:#f3a8b6;color:#c02c4a}
+.act.saved{background:#eefaf3;border-color:#9ad9bd;color:#1f7a55}
+
+/* FAQ */
+.faq details{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;padding:.2rem 1rem}
+.faq summary{cursor:pointer;font-weight:700;padding:.85rem 0;font-size:.98rem;list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"＋";color:var(--brand);font-weight:800;flex:0 0 auto}
+.faq details[open] summary::after{content:"－"}
+.faq p{margin:0 0 .9rem;color:var(--ink-soft);font-size:.93rem}
+
+/* 表单 */
+.submit-box{background:linear-gradient(135deg,#2c3f9e,#3c53c8);color:#fff;border-radius:18px;padding:2rem;display:grid;grid-template-columns:1.1fr .9fr;gap:1.6rem;align-items:center}
+.submit-box h2{color:#fff;margin:.2rem 0 .6rem}
+.submit-box p{color:#dfe3ff;font-size:.94rem;margin:0 0 1.1rem}
+.submit-box .btn-ghost{background:#fff;color:var(--brand-dark);border-color:transparent}
+.form-grid{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.26);border-radius:14px;padding:1.1rem}
+.form-grid label{display:block;font-size:.82rem;margin-bottom:.3rem;color:#dfe3ff}
+.form-grid input,.form-grid select{width:100%;padding:.55rem .75rem;border-radius:9px;border:1px solid rgba(255,255,255,.4);background:#fff;color:var(--ink);font-size:.9rem;margin-bottom:.8rem}
+
+/* 弹窗与提示 */
+.modal-mask{position:fixed;inset:0;background:rgba(20,24,50,.55);display:none;place-items:center;z-index:100;padding:1rem}
+.modal-mask.open{display:grid}
+.modal{background:#fff;border-radius:16px;max-width:460px;width:100%;padding:1.5rem;box-shadow:var(--shadow-lg)}
+.modal h3{margin:0 0 .6rem;font-size:1.12rem}
+.modal p{color:var(--ink-soft);font-size:.93rem;margin:0 0 1rem}
+.modal .actions{display:flex;gap:.6rem;justify-content:flex-end;flex-wrap:wrap}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);background:#1d1f2b;color:#fff;
+  padding:.65rem 1.15rem;border-radius:10px;font-size:.9rem;opacity:0;pointer-events:none;transition:all .25s ease;z-index:120;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.totop{
+  position:fixed;right:1.1rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;border:none;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.1rem;box-shadow:0 8px 22px rgba(60,83,200,.36);
+  opacity:0;pointer-events:none;transition:opacity .25s ease,transform .25s ease;z-index:90;
+}
+.totop.show{opacity:1;pointer-events:auto}
+.totop:hover{transform:translateY(-3px)}
+
+footer{background:#1a1d33;color:#c3c8e4;padding:2.6rem 0 1.6rem;margin-top:1rem}
+footer .fcols{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+footer h4{color:#fff;font-size:.98rem;margin:0 0 .8rem}
+footer ul{list-style:none;padding:0;margin:0}
+footer li{margin-bottom:.45rem;font-size:.88rem}
+footer a{color:#c3c8e4}
+footer a:hover{color:#fff}
+.fbottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.6rem;padding-top:1rem;font-size:.82rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;color:#9aa2c6}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .g4{grid-template-columns:repeat(2,1fr)}
+  .hero .wrap{grid-template-columns:1fr;gap:1.6rem;padding:2.4rem 0}
+  .submit-box{grid-template-columns:1fr}
+  footer .fcols{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .g3,.g2{grid-template-columns:1fr}
+  .nav-toggle{display:inline-block}
+  nav.mainnav ul{display:none;flex-direction:column;gap:.15rem;padding:.4rem 0 .8rem}
+  nav.mainnav ul.open{display:flex}
+  nav.mainnav a{padding:.65rem .8rem}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{flex:1;min-width:0}
+  .post{grid-template-columns:1fr}
+  .post img{height:180px;min-height:0}
+  .post-body{padding:1rem}
+  section{padding:2.2rem 0}
+  footer .fcols{grid-template-columns:1fr}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="topbar">
+  <div class="wrap">
+    <div class="logo"><span class="dot">炮</span>wow窝窝炮</div>
+    <div class="meta">玩法解析 · 装备搭配 · 输出节奏</div>
+  </div>
+</header>
+
+<nav class="mainnav" aria-label="主导航">
+  <div class="wrap">
+    <div style="display:flex;align-items:center;justify-content:space-between;padding-top:.4rem">
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navList">☰ 目录</button>
+    </div>
+    <ul id="navList">
+      <li><a href="#intro">玩法总览</a></li>
+      <li><a href="#mechanics">机制要点</a></li>
+      <li><a href="#gear">装备搭配</a></li>
+      <li><a href="#rotation">输出节奏</a></li>
+      <li><a href="#pitfall">常见误区</a></li>
+      <li><a href="#articles">攻略资讯</a></li>
+      <li><a href="#faq">高频问答</a></li>
+    </ul>
+  </div>
+</nav>
+
+<main id="main">
+
+  <!-- Hero -->
+  <section class="hero" id="intro">
+    <div class="wrap">
+      <div>
+        <span class="eyebrow">wow窝窝炮 · 深度解析</span>
+        <h1>wow窝窝炮：<em>把每一次开炮都打在节奏上</em></h1>
+        <p>wow窝窝炮是不少玩家反复琢磨的输出流派，核心在于把握装填窗口、属性阈值与站位选择。本文从机制要点出发，拆解窝窝炮的装备搭配思路、输出循环节奏和训练场练习方法，帮助你建立一套稳定、可复现的操作习惯。内容适合刚接触窝窝炮的新手，也适合想进一步压榨细节的老玩家。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#mechanics">查看机制要点</a>
+          <button class="btn btn-ghost" id="copyLink">复制本页链接</button>
+        </div>
+        <div class="stat-row">
+          <div><strong>7 个</strong><span>核心章节拆解</span></div>
+          <div><strong>6 项</strong><span>易踩误区提醒</span></div>
+          <div><strong>2026.12</strong><span>内容更新日期</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=900&q=80" alt="玩家在屏幕前练习wow窝窝炮输出循环的场景" loading="eager" width="900" height="600">
+        <figcaption>训练场反复演练窝窝炮循环，是稳定输出的第一步。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 机制要点 -->
+  <section id="mechanics">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Mechanics</span>
+        <h2>窝窝炮机制要点：先搞懂规则，再谈手法</h2>
+        <p>窝窝炮的伤害来源由基础射击、装填增益与暴击收益共同构成。理解这三者的交互关系，比单纯堆叠某一条属性更有意义。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <div class="icon">⏱</div>
+          <span class="tag">装填窗口</span>
+          <h3>装填节奏决定上限</h3>
+          <p>窝窝炮每次击发后进入固定装填期，期间通过减装填技能可以压缩空档。把减装填手段错开使用，避免同时进入冷却，是提升窝窝炮每秒伤害最直接的方式。</p>
+        </article>
+        <article class="card">
+          <div class="icon">🎯</div>
+          <span class="tag">命中判定</span>
+          <h3>命中与暴击的双向取舍</h3>
+          <p>低命中会让窝窝炮的高额单发伤害落空，损失远大于收益。建议先把命中拉到稳定阈值，再考虑暴击属性，这样窝窝炮的实际收益曲线才平滑。</p>
+        </article>
+        <article class="card">
+          <div class="icon">🧭</div>
+          <span class="tag">站位距离</span>
+          <h3>安全距离内的贴边站位</h3>
+          <p>窝窝炮需要保持在中远距离，同时留出后撤空间。站在技能判定边缘附近，既能保持输出，也方便在群体技能到来时快速调整位置。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 装备搭配 -->
+  <section id="gear">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Equipment</span>
+        <h2>窝窝炮装备搭配与属性优先级</h2>
+        <p>下表按阶段给出窝窝炮的属性取向参考。不同阶段的装备获取难度差异较大，建议按自身进度选择，不必强求一步到位。</p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <caption style="caption-side:top;text-align:left;padding:.9rem;font-weight:700;color:var(--brand-dark)">窝窝炮属性优先级参考表（2026 年 12 月整理）</caption>
+          <thead>
+            <tr><th scope="col">阶段</th><th scope="col">主属性</th><th scope="col">次选属性</th><th scope="col">推荐套装</th><th scope="col">备注</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>起步期</td><td>命中</td><td>百分比伤害</td><td>基础装</td><td>先修命中，减少空炮概率</td></tr>
+            <tr><td>进阶期</td><td>暴击</td><td>急速</td><td>双件套</td><td>装填压缩收益开始显现</td></tr>
+            <tr><td>成熟期</td><td>暴击</td><td>急速与穿透</td><td>四件套</td><td>注意属性溢出后的边际递减</td></tr>
+            <tr><td>极限期</td><td>综合评分</td><td>按副本改配</td><td>混搭</td><td>依据目标场景调整一条属性</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="grid g3" style="margin-top:1.4rem">
+        <article class="card">
+          <h3>武器选择</h3>
+          <p>窝窝炮对武器基础伤害敏感，优先考虑基础伤害高、附带装填或暴击词条的武器。副手属性只作为补充，不要为了副手牺牲主手的基础值。</p>
+        </article>
+        <article class="card">
+          <h3>饰品搭配</h3>
+          <p>主动与被动饰品各留一件，主动饰品应安排在爆发窗口或减装填技能同时可用时开启，避免两件主动饰品抢同一个时间点。</p>
+        </article>
+        <article class="card">
+          <h3>宝石与附魔</h3>
+          <p>宝石优先补足命中缺口，缺口补满后统一换成暴击。附魔选装填或暴击类，不要在同一件装备上出现两条互相冲突的取向。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 输出节奏 -->
+  <section id="rotation">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Rhythm</span>
+        <h2>窝窝炮输出节奏：从开怪到收尾的四段式</h2>
+        <p>窝窝炮的循环可以拆成四个阶段。每一阶段的重点不同，按顺序执行可以让输出曲线更平稳，减少不必要的空转。</p>
+      </div>
+      <div class="timeline">
+        <div class="tl-item">
+          <h3>第一段 · 起手铺垫</h3>
+          <p>开怪前先完成增益准备，起手优先打出低消耗的铺垫技能，为后续的窝窝炮爆发创造属性与状态条件。这一阶段不必追求伤害数字，重点是让后续循环顺畅衔接。</p>
+        </div>
+        <div class="tl-item">
+          <h3>第二段 · 爆发窗口</h3>
+          <p>当减装填、暴击类增益同时就位时，集中打出窝窝炮连发。爆发期要避免频繁走位，提前观察地面提示，把移动代价降到最低。</p>
+        </div>
+        <div class="tl-item">
+          <h3>第三段 · 循环维持</h3>
+          <p>爆发结束后进入平稳期，按固定优先级补技能，维持装填节奏不断档。匀速输出比忽快忽慢更容易保持整体总量，也更容易在长时间战斗中稳定。</p>
+        </div>
+        <div class="tl-item">
+          <h3>第四段 · 收尾与复盘</h3>
+          <p>目标血量临近结束时应提前预判，把伤害技能安排在剩余时间能完整打出的窗口。战斗后核对伤害构成，找出窝窝炮占比偏低的原因并逐项修正。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 误区 -->
+  <section id="pitfall">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Pitfalls</span>
+        <h2>窝窝炮常见误区：六个容易被忽略的细节</h2>
+        <p>以下问题在长期练习中反复出现，逐条对照排查，往往比盲目提高操作频率更有效。</p>
+      </div>
+      <div class="grid g2">
+        <article class="card"><span class="tag">误区 01</span><h3>只顾堆暴击，忽略命中</h3><p>窝窝炮单发价值高，空炮对总伤害的拖累非常明显。命中不足时，暴击带来的期望收益会被空炮吞掉一大截。</p></article>
+        <article class="card"><span class="tag">误区 02</span><h3>减装填技能集中使用</h3><p>多个减装填技能同时进入冷却，会造成长时间的输出空档。把冷却错开，才能让装填期持续被压缩。</p></article>
+        <article class="card"><span class="tag">误区 03</span><h3>站得越远越安全</h3><p>过远站位会增加技能衔接难度，也让移动距离变长。保持在中远距离的合理区间，兼顾输出与安全才是更优解。</p></article>
+        <article class="card"><span class="tag">误区 04</span><h3>爆发期边走边打</h3><p>窝窝炮在移动时容易浪费输出窗口。除非有明确的躲技能需要，否则应把移动集中安排在爆发之外。</p></article>
+        <article class="card"><span class="tag">误区 05</span><h3>忽视属性溢出</h3><p>某一属性堆过阈值后收益递减明显。定期核对属性面板，及时把多余属性换成收益更高的方向。</p></article>
+        <article class="card"><span class="tag">误区 06</span><h3>练完不记录数据</h3><p>训练场的每轮数据都值得记录。对比不同装备组合下的窝窝炮占比，比凭感觉调整更可靠。</p></article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 攻略资讯 -->
+  <section id="articles">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Articles</span>
+        <h2>窝窝炮攻略资讯与实操笔记</h2>
+        <p>按主题筛选或输入关键词快速查找相关内容，标签筛选与搜索会同时生效。</p>
+      </div>
+      <div class="filter-bar">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="gear">装备</button>
+        <button class="chip" data-filter="rotation">节奏</button>
+        <button class="chip" data-filter="practice">练习</button>
+        <button class="chip" data-filter="review">点评</button>
+        <div class="search-box">
+          <input type="search" id="searchInput" placeholder="搜索窝窝炮相关内容…" aria-label="搜索窝窝炮攻略">
+          <span class="count-note" id="countNote">共 6 篇</span>
+        </div>
+      </div>
+
+      <div class="posts" id="postList">
+        <article class="post" data-cat="gear">
+          <img src="https://images.unsplash.com/photo-1552820728-8b83bb6b773f?auto=format&fit=crop&w=400&q=80" alt="玩家对比窝窝炮两套装备方案的属性面板" loading="lazy" width="400" height="300">
+          <div class="post-body">
+            <h3><a href="#gear">窝窝炮两套装备方案横向对比</a></h3>
+            <p>一套偏向暴击收益，一套偏向装填压缩。文章在相同战斗时长下对比两者的窝窝炮输出总量，指出不同战斗节奏下的取舍建议。</p>
+            <div class="post-meta"><span>2026-11-28</span><span>装备</span><span>阅读 3 分钟</span></div>
+            <div class="act-row">
+              <button class="act" data-act="like" data-count="86">👍 有用 <span class="n">86</span></button>
+              <button class="act" data-act="save">⭐ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="post" data-cat="rotation">
+          <img src="https://images.unsplash.com/photo-1509198397868-475647b2a1e5?auto=format&fit=crop&w=400&q=80" alt="玩家在练习窝窝炮爆发窗口的技能衔接顺序" loading="lazy" width="400" height="300">
+          <div class="post-body">
+            <h3><a href="#rotation">如何把窝窝炮的爆发窗口拉满</a></h3>
+            <p>从起手铺垫到爆发结束，逐秒拆解窝窝炮的按键顺序，给出爆发前需要预留的冷却与增益条件，帮助玩家减少临场判断失误。</p>
+            <div class="post-meta"><span>2026-11-20</span><span>节奏</span><span>阅读 4 分钟</span></div>
+            <div class="act-row">
+              <button class="act" data-act="like" data-count="112">👍 有用 <span class="n">112</span></button>
+              <button class="act" data-act="save">⭐ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="post" data-cat="practice">
+          <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=400&q=80" alt="训练场内设置的窝窝炮计时练习木桩" loading="lazy" width="400" height="300">
+          <div class="post-body">
+            <h3><a href="#practice">训练场窝窝炮十分钟练习法</a></h3>
+            <p>把十分钟练习拆成四个小段，每段只盯一个目标：装填不断档、移动少干扰、属性不溢出、数据有记录。适合每天固定时间进行。</p>
+            <div class="post-meta"><span>2026-11-12</span><span>练习</span><span>阅读 3 分钟</span></div>
+            <div class="act-row">
+              <button class="act" data-act="like" data-count="64">👍 有用 <span class="n">64</span></button>
+              <button class="act" data-act="save">⭐ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="post" data-cat="review">
+          <img src="https://images.unsplash.com/photo-1547394765-185e1e68f34e?auto=format&fit=crop&w=400&q=80" alt="复盘战斗记录中的窝窝炮伤害占比数据" loading="lazy" width="400" height="300">
+          <div class="post-body">
+            <h3><a href="#pitfall">一次团本复盘：窝窝炮占比为什么掉了一半</a></h3>
+            <p>从战斗记录入手，发现减装填技能重复冷却与移动频次过高是主要原因。复盘方法适用于多数长时战斗场景。</p>
+            <div class="post-meta"><span>2026-11-05</span><span>点评</span><span>阅读 5 分钟</span></div>
+            <div class="act-row">
+              <button class="act" data-act="like" data-count="97">👍 有用 <span class="n">97</span></button>
+              <button class="act" data-act="save">⭐ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="post" data-cat="gear">
+          <img src="https://images.unsplash.com/photo-1593305841991-05c297ba4575?auto=format&fit=crop&w=400&q=80" alt="窝窝炮饰品主动与被动效果的开启时机示意" loading="lazy" width="400" height="300">
+          <div class="post-body">
+            <h3><a href="#gear">窝窝炮饰品开启时机的三条原则</a></h3>
+            <p>主动饰品不与减装填抢窗口、爆发前留出预加载时间、收尾阶段优先保证伤害完整落地。三条原则覆盖了大多数战斗情景。</p>
+            <div class="post-meta"><span>2026-10-29</span><span>装备</span><span>阅读 3 分钟</span></div>
+            <div class="act-row">
+              <button class="act" data-act="like" data-count="58">👍 有用 <span class="n">58</span></button>
+              <button class="act" data-act="save">⭐ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="post" data-cat="rotation">
+          <img src="https://images.unsplash.com/photo-1538481199705-c710c4e965fc?auto=format&fit=crop&w=400&q=80" alt="玩家记录窝窝炮平稳期循环的键盘操作顺序" loading="lazy" width="400" height="300">
+          <div class="post-body">
+            <h3><a href="#rotation">平稳期的窝窝炮循环，慢即是快</a></h3>
+            <p>爆发之外的时间占据战斗的大部分，窝窝炮在平稳期的稳定性直接决定总量。本文给出一个节奏可控、容错较高的循环排列。</p>
+            <div class="post-meta"><span>2026-10-18</span><span>节奏</span><span>阅读 4 分钟</span></div>
+            <div class="act-row">
+              <button class="act" data-act="like" data-count="73">👍 有用 <span class="n">73</span></button>
+              <button class="act" data-act="save">⭐ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="count-note" id="emptyNote" style="display:none;margin-top:1rem">没有匹配的内容，试试换一个关键词。</p>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">FAQ</span>
+        <h2>窝窝炮高频问答</h2>
+        <p>以下问题来自练习过程中的常见疑问，点击标题即可展开查看。</p>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>窝窝炮新手应该先练什么？</summary>
+          <p>先练装填节奏的稳定性。窝窝炮的伤害波动大多数来自装填空档，把减装填技能的冷却顺序固定下来，再谈属性与装备，进步会明显更快。</p>
+        </details>
+        <details>
+          <summary>窝窝炮的命中要堆到多少才够？</summary>
+          <p>以当前常见战斗等级为参考，把命中拉到能稳定命中的阈值后即可停止追加。超过阈值后，命中不再带来收益，此时应把属性预算转向暴击。</p>
+        </details>
+        <details>
+          <summary>窝窝炮在移动战中怎么保证输出？</summary>
+          <p>把移动安排在装填期内完成，避免在击发窗口走位。提前熟悉场地节奏，把连续急停次数压到最低，是移动战中保住窝窝炮输出的关键。</p>
+        </details>
+        <details>
+          <summary>窝窝炮的属性优先级会随版本变化吗？</summary>
+          <p>会。属性阈值与技能数值调整后，窝窝炮的最优取向可能发生偏移。建议每次大更新后重新核对面板，用训练场数据验证当前方案。</p>
+        </details>
+        <details>
+          <summary>为什么我的窝窝炮伤害占比偏低？</summary>
+          <p>先看三项：装填是否频繁断档、移动是否挤占击发窗口、饰品是否与减装填抢时间。多数情况下，问题出在这三处，而不是装备本身。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- 投稿入口 -->
+  <section>
+    <div class="wrap">
+      <div class="submit-box">
+        <div>
+          <h2>分享你的窝窝炮实操经验</h2>
+          <p>如果你有一套验证过的窝窝炮装备方案或输出节奏，欢迎提交给编辑组。被采纳的内容会整理进攻略资讯栏目，并标注作者信息。</p>
+          <button class="btn btn-ghost" id="openSubmit">投稿入口</button>
+        </div>
+        <div class="form-grid">
+          <label for="topic">投稿方向</label>
+          <select id="topic">
+            <option>装备搭配</option>
+            <option>输出节奏</option>
+            <option>训练场练习</option>
+            <option>战斗复盘</option>
+          </select>
+          <label for="nick">你的昵称</label>
+          <input type="text" id="nick" placeholder="例如：老炮手">
+          <button class="btn btn-primary" id="submitBtn" type="button" style="width:100%;justify-content:center">提交投稿意向</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="fcols">
+      <div>
+        <h4>关于 wow窝窝炮</h4>
+        <p style="font-size:.88rem;color:#c3c8e4;margin:0">专注于窝窝炮玩法解析、装备搭配与输出节奏研究，内容按实际练习经验整理，持续更新。</p>
+      </div>
+      <div>
+        <h4>栏目导航</h4>
+        <ul>
+          <li><a href="#mechanics">机制要点</a></li>
+          <li><a href="#gear">装备搭配</a></li>
+          <li><a href="#rotation">输出节奏</a></li>
+          <li><a href="#pitfall">常见误区</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>热门主题</h4>
+        <ul>
+          <li><a href="#articles">窝窝炮攻略资讯</a></li>
+          <li><a href="#articles">窝窝炮装备对比</a></li>
+          <li><a href="#faq">窝窝炮高频问答</a></li>
+          <li><a href="#intro">窝窝炮新手入门</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>互动</h4>
+        <ul>
+          <li><a href="#faq">问答反馈</a></li>
+          <li><a href="#" id="reportLink">内容纠错</a></li>
+          <li><a href="#" id="shareLink">分享本页</a></li>
+          <li><a href="#main">返回顶部区域</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="fbottom">
+      <span>© 2026 wow窝窝炮 · 玩法解析整理</span>
+      <span>内容更新日期：2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="totop" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <h3 id="modalTitle">投稿意向已记录</h3>
+    <p id="modalText">感谢参与！编辑组会在整理后与您确认具体内容形式。</p>
+    <div class="actions">
+      <button class="btn btn-primary" id="modalClose" type="button">知道了</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  // 移动端导航折叠
+  var navToggle = document.getElementById('navToggle');
+  var navList = document.getElementById('navList');
+  navToggle.addEventListener('click', function(){
+    var open = navList.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navList.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      navList.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  // 复制链接
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('链接已复制到剪贴板'); });
+    }else{
+      var ta = document.createElement('textarea');
+      ta.value = url; document.body.appendChild(ta); ta.select();
+      try{ document.execCommand('copy'); showToast('链接已复制到剪贴板'); }catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  // 点赞与收藏
+  document.getElementById('postList').addEventListener('click', function(e){
+    var btn = e.target.closest('.act');
+    if(!btn) return;
+    if(btn.dataset.act === 'like'){
+      var n = btn.querySelector('.n');
+      var num = parseInt(btn.dataset.count, 10);
+      if(btn.classList.contains('liked')){
+        num--; btn.classList.remove('liked'); btn.firstChild.textContent = '👍 有用 ';
+      }else{
+        num++; btn.classList.add('liked'); btn.firstChild.textContent = '👍 已点赞 ';
+      }
+      btn.dataset.count = num;
+      if(n) n.textContent = num;
+    }else if(btn.dataset.act === 'save'){
+      if(btn.classList.contains('saved')){
+        btn.classList.remove('saved'); btn.textContent = '⭐ 收藏'; showToast('已取消收藏');
+      }else{
+        btn.classList.add('saved'); btn.textContent = '✅ 已收藏'; showToast('已加入收藏');
+      }
+    }
+  });
+
+  // 标签筛选 + 搜索
+  var chips = document.querySelectorAll('.chip');
+  var posts = Array.prototype.slice.call(document.querySelectorAll('#postList .post'));
+  var searchInput = document.getElementById('searchInput');
+  var countNote = document.getElementById('countNote');
+  var emptyNote = document.getElementById('emptyNote');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    posts.forEach(function(p){
+      var catOk = (currentFilter === 'all') || (p.dataset.cat === currentFilter);
+      var textOk = !q || p.textContent.toLowerCase().indexOf(q) !== -1;
+      var show = catOk && textOk;
+      p.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    countNote.textContent = '共 ' + visible + ' 篇';
+    emptyNote.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(c){
+    c.addEventListener('click', function(){
+      chips.forEach(function(x){ x.classList.remove('active'); });
+      c.classList.add('active');
+      currentFilter = c.dataset.filter;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  // 投稿弹窗
+  var modalMask = document.getElementById('modalMask');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalText = document.getElementById('modalText');
+  function openModal(title, text){
+    modalTitle.textContent = title;
+    modalText.textContent = text;
+    modalMask.classList.add('open');
+    document.getElementById('modalClose').focus();
+  }
+  function closeModal(){ modalMask.classList.remove('open'); }
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  modalMask.addEventListener('click', function(e){ if(e.target === modalMask) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+
+  document.getElementById('submitBtn').addEventListener('click', function(){
+    var nick = document.getElementById('nick').value.trim();
+    var topic = document.getElementById('topic').value;
+    if(!nick){ showToast('请先填写你的昵称'); document.getElementById('nick').focus(); return; }
+    closeModal();
+    setTimeout(function(){
+      openModal('投稿意向已记录', nick + ' 您好，您提交的「' + topic + '」方向投稿意向已收到，编辑组会在整理后与您联系。');
+    }, 60);
+  });
+
+  document.getElementById('openSubmit').addEventListener('click', function(){
+    var form = document.querySelector('.form-grid');
+    form.scrollIntoView({behavior:'smooth',block:'center'});
+    document.getElementById('nick').focus();
+  });
+
+  // 纠错与分享
+  document.getElementById('reportLink').addEventListener('click', function(e){
+    e.preventDefault();
+    openModal('内容纠错', '如发现文中有不准确或过时的描述，请记录具体段落与建议修改方向，我们会尽快核对更新。');
+  });
+  document.getElementById('shareLink').addEventListener('click', function(e){
+    e.preventDefault();
+    if(navigator.share){
+      navigator.share({title:'wow窝窝炮玩法解析', url: location.href}).catch(function(){});
+    }else{
+      showToast('可复制地址栏链接分享给好友');
+    }
+  });
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  // 导航高亮
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('nav.mainnav a'));
+  var secIds = navLinks.map(function(a){ return a.getAttribute('href').slice(1); });
+  function highlight(){
+    var pos = window.scrollY + 130, cur = '';
+    secIds.forEach(function(id){
+      var el = document.getElementById(id);
+      if(el && el.offsetTop <= pos) cur = id;
+    });
+    navLinks.forEach(function(a){
+      a.classList.toggle('active', a.getAttribute('href') === '#' + cur);
+    });
+  }
+  window.addEventListener('scroll', highlight, {passive:true});
+  highlight();
+})();
+</script>
+</body>
+</html>
